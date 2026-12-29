@@ -43,7 +43,10 @@ tekup_skills_java_november_batch/
 │
 ├── java_basics/
 ├── variables_and_data_types/
+├── type_casting/
 ├── operators/
+├── methods/
+├── class_and_objects/
 ├── conditional_statements/
 ├── loops/
 ├── patterns/
